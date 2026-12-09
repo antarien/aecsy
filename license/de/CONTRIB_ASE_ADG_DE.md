@@ -6,7 +6,7 @@ Dieses Repository verwendet LICENSE.md (ASE-ADG-LIC-2026-10-16-1.0) und PJV.md (
 
 ## Öffentliche Nutzung
 
-Öffentliche Komponenten dürfen ohne PaaS-Abonnement heruntergeladen, geklont, geforkt und entwickelt werden, auch nach Kündigung. Befolgen Sie die LIC hinsichtlich Beitrags-, Weitergabe- und kommerzieller Produktpflichten. Ein eigenständiges Spiel, ein Client oder Werkzeug bleibt Ihr Produkt; ein dafür entwickeltes Engine-Modul oder Plugin gehört in das Beitragsverfahren.
+Öffentliche Komponenten dürfen ohne PaaS-Abonnement heruntergeladen, geklont, geforkt und entwickelt werden, auch nach Kündigung. Befolgen Sie die LIC hinsichtlich Beitrags-, Weitergabe- und kommerzieller Produktpflichten. Die Nutzung der Komponenten für KI-Training, Text und Data Mining, Datensätze, Embeddings oder Retrieval-Korpora erfordert einen gesonderten schriftlichen Lizenzvertrag mit der ANTARES SIMULACAO LTDA (LIC 4.5 bis 4.7). Ein eigenständiges Spiel, ein Client oder Werkzeug bleibt Ihr Produkt; ein dafür entwickeltes Engine-Modul oder Plugin gehört in das Beitragsverfahren.
 
 ## Vor der Entwicklung
 

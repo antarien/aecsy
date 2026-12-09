@@ -50,6 +50,21 @@ This is a custom license. It is not the MIT License, the Apache License or an un
 
 4.4 Subject to compliance, public permissions are granted for the duration of the relevant intellectual-property rights. Discontinuing distribution or membership does not by itself cancel them. This Agreement is not a promise of future versions, free hosting, support or acceptance of a contribution.
 
+4.5 Jan Ohlmann, as rightsholder, and the Licensor reserve all rights to AI Use of Components. “AI Use” means using Components, in whole or in part, including source code, documentation, comments, commit history and metadata: for training, pre-training, fine-tuning, distillation, evaluation or benchmarking of artificial-intelligence or machine-learning models; for text and data mining; for compiling, enriching or distributing datasets or corpora; for creating code embeddings, vector indexes or retrieval corpora for models or AI services; or for any other automated reproduction or extraction intended to develop or improve AI systems. AI Use is covered whether it is carried out directly or through third parties, crawlers, agents or service providers, and whether the Components were obtained from the Licensor's repositories or from a fork, mirror, archive or package. This section applies equally to Public Components, restricted Components and Contributions.
+
+4.6 The permissions in sections 4.1, 4.2, 5 and 7.1, in particular to copy, study, execute and use, do not include AI Use. AI Use is permitted only under a separate written license agreement with the Licensor, concluded under authority granted by Jan Ohlmann; remuneration is agreed in that agreement. Accepting this Agreement or downloading, cloning, forking, mirroring or publishing a Component does not grant such a license. Working on your own copy within the permissions of this Agreement with an AI-assisted development tool is not AI Use if the tool's provider may not use the material to train, fine-tune or evaluate models; the same applies to a local index used solely for that work and not made available to others. Sections 4.5 to 4.7 do not restrict Jan Ohlmann or the Licensor in exercising their own rights.
+
+4.7 Sections 4.5 and 4.6 constitute a reservation of rights under section 44b(3) of the German Copyright Act (UrhG) and Article 4(3) of Directive (EU) 2019/790, and under the corresponding provisions of other legal systems; providers of general-purpose AI models must comply with it under Article 53(1)(c) of Regulation (EU) 2024/1689. Under Brazilian law, any use of a work requires prior and express authorization (Articles 29 and 31 of Law 9.610/1998, applicable to computer programs under Article 2 of Law 9.609/1998); no authorization is given for AI Use. The reservation applies regardless of whether you accept this Agreement under section 3.1. It is also expressed in machine-readable form, in particular by the block below, by the line “TDM-Reservation: 1” in file headers and, on the Licensor's websites, by the TDM Reservation Protocol and `robots.txt`. Mandatory statutory exceptions that cannot be reserved, in particular text and data mining for scientific research by research organisations and cultural heritage institutions where applicable law permits it for the material concerned, remain unaffected; section 1.3 applies.
+
+```text
+TDM-Reservation: 1
+TDM-Policy: https://lic.antarien.com/
+Content-Usage: train-ai=n, ai-use=n
+Rightsholder: Jan Ohlmann
+Licensor: ANTARES SIMULACAO LTDA, CNPJ 69.363.366/0001-21
+Scope: all material in this repository licensed under LicenseRef-ASE-LIC
+```
+
 ## 5. Restricted and Enterprise permissions
 
 5.1 A restricted Component may be used only within its documented authorization. A community authorization can arise from an approved project role; an Enterprise authorization arises from the relevant customer agreement. Neither grants access to every private repository.
@@ -93,6 +108,8 @@ This is a custom license. It is not the MIT License, the Apache License or an un
 7.6 To the extent you may grant them, the rights include necessary patent and utility-model permissions to use, make, have made, modify, distribute and supply the Contribution and authorized combinations. No new patent charge or withdrawal arises merely from departure. If you lack necessary authority, disclose the limitation before submission and do not submit incompatible material.
 
 7.7 Rights in included marks, images and other materials extend only to their authorized use with the Contribution. They do not allow general appropriation of an entity's branding, identity or endorsement. License changes on departure to AGPL, Creative Commons or another license are not triggered by this Agreement.
+
+7.8 The rights in section 7.1, including the right to sublicense, do not include AI Use by third parties. A license agreement under section 4.6 covers another person's Contribution only with that person's separate written consent.
 
 ## 8. Provenance, third-party materials and responsibility
 

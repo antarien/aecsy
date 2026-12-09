@@ -4,7 +4,7 @@ This repository uses `LICENSE.md` (ASE-ADG-LIC-2026-10-16-1.0) and `PJV.md` (ASE
 
 ## Public use
 
-Public Components may be downloaded, cloned, forked and developed without a PaaS subscription, including after cancellation. Follow the LIC for contribution duties, redistribution and commercial Products. An independent game, client or tool remains your Product; an Engine module or plugin developed for it belongs in the contribution process.
+Public Components may be downloaded, cloned, forked and developed without a PaaS subscription, including after cancellation. Follow the LIC for contribution duties, redistribution and commercial Products. Use of Components for AI training, text and data mining, datasets, embeddings or retrieval corpora requires a separate written license agreement with ANTARES SIMULACAO LTDA (LIC 4.5 to 4.7). An independent game, client or tool remains your Product; an Engine module or plugin developed for it belongs in the contribution process.
 
 ## Before development
 

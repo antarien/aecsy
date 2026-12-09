@@ -52,6 +52,21 @@ Dies ist eine eigene Lizenz. Sie ist weder die MIT-Lizenz noch die Apache-Lizenz
 
 4.4 Bei Einhaltung der Bedingungen werden öffentliche Befugnisse für die Dauer der betreffenden Schutzrechte eingeräumt. Die Einstellung des Vertriebs oder die Beendigung der Mitgliedschaft hebt sie nicht für sich genommen auf. Dieser Vertrag enthält keine Zusage künftiger Versionen, kostenlosen Hostings, Supports oder der Annahme eines Beitrags.
 
+4.5 Jan Ohlmann als Rechtsinhaber und die Lizenzgeberin behalten sich alle Rechte an der KI-Nutzung von Komponenten vor. „KI-Nutzung“ bezeichnet die Verwendung von Komponenten, ganz oder teilweise, einschließlich Quellcode, Dokumentation, Kommentaren, Commit-Historie und Metadaten: zum Training, Vortraining, Feintuning, zur Destillation, Evaluierung oder zum Benchmarking von Modellen der künstlichen Intelligenz oder des maschinellen Lernens; zum Text und Data Mining; zum Zusammenstellen, Anreichern oder Verbreiten von Datensätzen oder Korpora; zum Erstellen von Code-Embeddings, Vektorindizes oder Retrieval-Korpora für Modelle oder KI-Dienste; oder zu jeder anderen automatisierten Vervielfältigung oder Extraktion, die der Entwicklung oder Verbesserung von KI-Systemen dient. Erfasst ist die KI-Nutzung unabhängig davon, ob sie unmittelbar oder durch Dritte, Crawler, Agenten oder Dienstleister erfolgt und ob die Komponenten aus den Repositorys der Lizenzgeberin oder aus einem Fork, Spiegel, Archiv oder Paket stammen. Dieser Abschnitt gilt gleichermaßen für öffentliche Komponenten, beschränkte Komponenten und Beiträge.
+
+4.6 Die Befugnisse aus den Abschnitten 4.1, 4.2, 5 und 7.1, insbesondere zum Kopieren, Untersuchen, Ausführen und Verwenden, umfassen keine KI-Nutzung. KI-Nutzung ist nur aufgrund eines gesonderten schriftlichen Lizenzvertrags mit der Lizenzgeberin erlaubt, den sie aufgrund einer von Jan Ohlmann erteilten Befugnis schließt; die Vergütung wird in diesem Vertrag vereinbart. Die Annahme dieses Vertrags sowie das Herunterladen, Klonen, Forken, Spiegeln oder Veröffentlichen einer Komponente gewähren keine solche Lizenz. Die Arbeit an Ihrer eigenen Kopie im Rahmen der Befugnisse dieses Vertrags mit einem KI-gestützten Entwicklungswerkzeug ist keine KI-Nutzung, wenn der Anbieter des Werkzeugs das Material nicht zum Training, Feintuning oder zur Evaluierung von Modellen verwenden darf; dasselbe gilt für einen lokalen Index, der allein dieser Arbeit dient und anderen nicht zugänglich gemacht wird. Die Abschnitte 4.5 bis 4.7 beschränken Jan Ohlmann und die Lizenzgeberin nicht in der Ausübung ihrer eigenen Rechte.
+
+4.7 Die Abschnitte 4.5 und 4.6 sind ein Nutzungsvorbehalt nach § 44b Abs. 3 des deutschen Urheberrechtsgesetzes (UrhG) und Art. 4 Abs. 3 der Richtlinie (EU) 2019/790 sowie nach den entsprechenden Vorschriften anderer Rechtsordnungen; Anbieter von KI-Modellen mit allgemeinem Verwendungszweck müssen ihn nach Art. 53 Abs. 1 Buchst. c der Verordnung (EU) 2024/1689 einhalten. Nach brasilianischem Recht bedarf jede Nutzung eines Werks der vorherigen und ausdrücklichen Erlaubnis (Art. 29 und 31 des Gesetzes 9.610/1998, für Computerprogramme anwendbar nach Art. 2 des Gesetzes 9.609/1998); für KI-Nutzung wird keine Erlaubnis erteilt. Der Vorbehalt gilt unabhängig davon, ob Sie diesen Vertrag nach Abschnitt 3.1 annehmen. Er ist zusätzlich maschinenlesbar erklärt, insbesondere durch den nachstehenden Block, durch die Zeile „TDM-Reservation: 1“ in den Datei-Headern und auf den Websites der Lizenzgeberin durch das TDM Reservation Protocol und `robots.txt`. Zwingende gesetzliche Ausnahmen, die keinem Vorbehalt zugänglich sind, insbesondere das Text und Data Mining für Zwecke der wissenschaftlichen Forschung durch Forschungsorganisationen und Kulturerbe-Einrichtungen, soweit das anwendbare Recht es für das betreffende Material erlaubt, bleiben unberührt; Abschnitt 1.3 gilt.
+
+```text
+TDM-Reservation: 1
+TDM-Policy: https://lic.antarien.com/
+Content-Usage: train-ai=n, ai-use=n
+Rightsholder: Jan Ohlmann
+Licensor: ANTARES SIMULACAO LTDA, CNPJ 69.363.366/0001-21
+Scope: all material in this repository licensed under LicenseRef-ASE-LIC
+```
+
 ## 5. Beschränkte und Enterprise-Befugnisse
 
 5.1 Eine beschränkte Komponente darf nur im Rahmen ihrer dokumentierten Berechtigung verwendet werden. Eine Community-Berechtigung kann aus einer genehmigten Projektrolle entstehen; eine Enterprise-Berechtigung aus dem jeweiligen Kundenvertrag. Keine davon gewährt Zugang zu jedem privaten Repository.
@@ -95,6 +110,8 @@ Dies ist eine eigene Lizenz. Sie ist weder die MIT-Lizenz noch die Apache-Lizenz
 7.6 Soweit Sie sie einräumen dürfen, umfassen die Rechte notwendige Patent- und Gebrauchsmusterbefugnisse zur Nutzung, Herstellung, Herstellung durch Dritte, Änderung, Verbreitung und Bereitstellung des Beitrags und genehmigter Kombinationen. Allein durch ein Ausscheiden entsteht keine neue Patentgebühr oder Rücknahme. Fehlt Ihnen die notwendige Befugnis, legen Sie die Beschränkung vor Einreichung offen und reichen Sie kein unvereinbares Material ein.
 
 7.7 Rechte an enthaltenen Marken, Bildern und anderen Materialien erstrecken sich nur auf ihre erlaubte Nutzung mit dem Beitrag. Sie gestatten keine allgemeine Aneignung des Markenauftritts, der Identität oder einer Unterstützungsbekundung eines Unternehmens. Dieser Vertrag löst bei Ausscheiden keinen Wechsel zu AGPL, Creative Commons oder einer anderen Lizenz aus.
+
+7.8 Die Rechte aus Abschnitt 7.1 einschließlich des Rechts zur Unterlizenzierung umfassen keine KI-Nutzung durch Dritte. Ein Lizenzvertrag nach Abschnitt 4.6 erfasst den Beitrag einer anderen Person nur mit deren gesonderter schriftlicher Zustimmung.
 
 ## 8. Herkunft, Drittmaterialien und Verantwortung
 

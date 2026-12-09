@@ -52,6 +52,21 @@ Esta é uma licença própria. Não é a Licença MIT, a Licença Apache nem uma
 
 4.4 Sujeitas ao cumprimento, as permissões públicas são concedidas pelo prazo dos direitos de propriedade intelectual pertinentes. A interrupção da distribuição ou da condição de Membro, por si só, não as cancela. Este Contrato não é uma promessa de versões futuras, hospedagem gratuita, suporte ou aceitação de uma contribuição.
 
+4.5 Jan Ohlmann, como titular dos direitos, e a Licenciadora reservam todos os direitos sobre o Uso de IA dos Componentes. “Uso de IA” significa utilizar Componentes, no todo ou em parte, inclusive código-fonte, documentação, comentários, histórico de commits e metadados: para treinamento, pré-treinamento, ajuste fino (fine-tuning), destilação, avaliação ou benchmarking de modelos de inteligência artificial ou de aprendizado de máquina; para mineração de textos e dados; para compilar, enriquecer ou distribuir conjuntos de dados (datasets) ou corpora; para criar embeddings de código, índices vetoriais ou corpora de recuperação (retrieval) para modelos ou serviços de IA; ou para qualquer outra reprodução ou extração automatizada destinada a desenvolver ou aprimorar sistemas de IA. O Uso de IA é abrangido seja realizado diretamente ou por meio de terceiros, crawlers, agentes ou prestadores de serviços, e tenham os Componentes sido obtidos dos repositórios da Licenciadora ou de um fork, espelho, arquivo ou pacote. Esta seção aplica-se igualmente a Componentes Públicos, Componentes restritos e Contribuições.
+
+4.6 As permissões das seções 4.1, 4.2, 5 e 7.1, em especial para copiar, estudar, executar e utilizar, não incluem o Uso de IA. O Uso de IA somente é permitido mediante contrato de licença escrito e separado com a Licenciadora, celebrado com base em poderes concedidos por Jan Ohlmann; a remuneração é acordada nesse contrato. A aceitação deste Contrato ou o download, a clonagem, a bifurcação (fork), o espelhamento ou a publicação de um Componente não concedem tal licença. Trabalhar na sua própria cópia, dentro das permissões deste Contrato, com uma ferramenta de desenvolvimento assistida por IA não é Uso de IA se o fornecedor da ferramenta não puder utilizar o material para treinar, ajustar ou avaliar modelos; o mesmo vale para um índice local utilizado exclusivamente para esse trabalho e não disponibilizado a outras pessoas. As seções 4.5 a 4.7 não restringem Jan Ohlmann nem a Licenciadora no exercício de seus próprios direitos.
+
+4.7 As seções 4.5 e 4.6 constituem reserva de direitos nos termos do § 44b, alínea 3, da Lei alemã de Direitos Autorais (UrhG) e do artigo 4(3) da Diretiva (UE) 2019/790, bem como das disposições correspondentes de outros ordenamentos jurídicos; os fornecedores de modelos de IA de finalidade geral devem respeitá-la nos termos do artigo 53(1)(c) do Regulamento (UE) 2024/1689. Pelo direito brasileiro, qualquer utilização de obra depende de autorização prévia e expressa (arts. 29 e 31 da Lei nº 9.610/1998, aplicáveis ao programa de computador nos termos do art. 2º da Lei nº 9.609/1998); nenhuma autorização é concedida para o Uso de IA. A reserva aplica-se independentemente de você aceitar este Contrato nos termos da seção 3.1. Ela também é expressa em formato legível por máquina, em especial pelo bloco abaixo, pela linha “TDM-Reservation: 1” nos cabeçalhos dos arquivos e, nos sites da Licenciadora, pelo TDM Reservation Protocol e pelo `robots.txt`. Exceções legais imperativas que não admitem reserva, em especial a mineração de textos e dados para fins de pesquisa científica por organizações de pesquisa e instituições de patrimônio cultural, na medida em que a legislação aplicável a permita para o material em questão, não são afetadas; aplica-se a seção 1.3.
+
+```text
+TDM-Reservation: 1
+TDM-Policy: https://lic.antarien.com/
+Content-Usage: train-ai=n, ai-use=n
+Rightsholder: Jan Ohlmann
+Licensor: ANTARES SIMULACAO LTDA, CNPJ 69.363.366/0001-21
+Scope: all material in this repository licensed under LicenseRef-ASE-LIC
+```
+
 ## 5. Permissões restritas e Enterprise
 
 5.1 Um Componente restrito só pode ser utilizado dentro da sua autorização documentada. Uma autorização comunitária pode decorrer de uma função aprovada no projeto; uma autorização Enterprise decorre do respectivo contrato de cliente. Nenhuma delas concede acesso a todos os repositórios privados.
@@ -95,6 +110,8 @@ Esta é uma licença própria. Não é a Licença MIT, a Licença Apache nem uma
 7.6 Na medida em que você possa concedê-las, os direitos incluem as permissões necessárias de patente e de modelo de utilidade para usar, fabricar, mandar fabricar, modificar, distribuir e fornecer a Contribuição e as combinações autorizadas. Nenhuma nova cobrança de patente ou retirada decorre apenas da saída. Se você não tiver os poderes necessários, divulgue a limitação antes da submissão e não submeta material incompatível.
 
 7.7 Os direitos sobre marcas, imagens e outros materiais incluídos estendem-se apenas ao seu uso autorizado com a Contribuição. Eles não permitem a apropriação geral da marca, da identidade ou do endosso de uma entidade. Mudanças de licença na saída para AGPL, Creative Commons ou outra licença não são desencadeadas por este Contrato.
+
+7.8 Os direitos da seção 7.1, inclusive o direito de sublicenciar, não incluem o Uso de IA por terceiros. Um contrato de licença nos termos da seção 4.6 abrange a Contribuição de outra pessoa somente com o consentimento escrito e separado dessa pessoa.
 
 ## 8. Procedência, materiais de terceiros e responsabilidade
 
